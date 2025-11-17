@@ -1,0 +1,25 @@
+.table-responsive {
+  overflow: visible !important;
+}
+
+.table-responsive table {
+  overflow: visible !important;
+}
+
+.table-responsive table thead {
+  overflow: visible !important;
+}
+
+.table-responsive table thead tr {
+  overflow: visible !important;
+}
+
+.table-responsive table thead th {
+  overflow: visible !important;
+  position: relative;
+}
+
+.table thead th .dropdown-menu {
+  position: absolute !important;
+  z-index: 1050;
+}
